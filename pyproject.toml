@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enclosure-dfm-kit"
+version = "0.1.0"
+description = "Mechanical enclosure DFM & IPC-2221 PCB trace/clearance calculator CLI"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Frank-amber" }]
+
+[project.scripts]
+dfm-kit = "enclosure_dfm_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
